@@ -1,9 +1,10 @@
 {
-  "version": "1.0.0",
-  "version_code": 102,
+  "version": "1.0.5",
+  "version_code": 105,
   "url": "https://raw.githubusercontent.com/RayH7/rhs-console/main/RHS-Console.apk",
-  "size": 87042315,
-  "sha256": "65ba5a0583cd96ef68538e755175fb80d276763521563328ad1e29fa38c2db41",
-  "notes": "\u0623\u0648\u0644 \u0646\u0633\u062e\u0629 \u0628\u0646\u0638\u0627\u0645 \u0627\u0644\u062a\u062d\u062f\u064a\u062b \u062f\u0627\u062e\u0644 \u0627\u0644\u062a\u0637\u0628\u064a\u0642",
-  "cert_sha256": "0F:DA:93:4F:D4:28:C8:F9:AB:BF:03:D0:CD:1C:E3:11:56:0D:68:22:AB:31:47:BB:4B:CB:98:B0:48:39:48:9B"
+  "size": 88268534,
+  "sha256": "f24aa7bb109e6bdb1cbd19f2915a5e90747a0989f2fc72241ca5a70ce4bf2b6a",
+  "notes": "ترجمة أسرع وأدق، ذاكرة محلية للجمل، تبليغ عن ترجمة غلط، دليل أول تشغيل، وحماية أقوى للتحكم بالجوال",
+  "cert_sha256": "0F:DA:93:4F:D4:28:C8:F9:AB:BF:03:D0:CD:1C:E3:11:56:0D:68:22:AB:31:47:BB:4B:CB:98:B0:48:39:48:9B",
+  "downloader_code": "6692141"
 }

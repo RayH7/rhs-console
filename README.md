@@ -6,7 +6,7 @@
 [RHS-Console.apk](https://raw.githubusercontent.com/RayH7/rhs-console/main/RHS-Console.apk)
 
 بصمة الملف (SHA-256):
-`075955da472bd9acccc4fd9a45f61019cf85a853eba58442592b4a13a252f432`
+`b7aa9b2aff0c020f129081282b6ea577ec784bf696ac26c85b30f063057e1697`
 
 ## ليش يطلع تحذير عند التحميل؟
 أي ملف APK يُحمَّل من خارج المتاجر يطلع له تحذير من المتصفح أو من برنامج الحماية، وهذا عام لكل التطبيقات. التطبيق موقّع بتوقيع RHS LABS، وبعد التثبيت يتحدّث من داخله.

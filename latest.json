@@ -1,10 +1,10 @@
 {
-  "version": "1.0.10",
-  "version_code": 110,
-  "url": "https://raw.githubusercontent.com/RayH7/rhs-console/main/RHS-Console.apk",
-  "size": 74682846,
-  "sha256": "075955da472bd9acccc4fd9a45f61019cf85a853eba58442592b4a13a252f432",
-  "notes": "اتصال أثبت بالبلايستيشن، والريموت والأزرار مضبوطة، و«وش فاتني؟» يلخّص لك اللي صار، وزر «الترجمة غلط»، ووضع التعلّم، وأسماء شخصيات ثابتة، وترجمة أسرع",
+  "version": "1.0.11",
+  "version_code": 111,
+  "url": "https://raw.githubusercontent.com/RayH7/rhs-console/9ccb5cb953c4d7f9456678ec64bd1a5e0f9efc84/RHS-Console.apk",
+  "size": 74756756,
+  "sha256": "b7aa9b2aff0c020f129081282b6ea577ec784bf696ac26c85b30f063057e1697",
+  "notes": "ربط البلايستيشن صار أوضح وأثبت، وبطاقة البلايستيشن تعرض عنوانه قبل الربط، وتصميم جديد للجوال والتلفزيون، وإصلاح الصور في «ترجمة مباشرة»",
   "cert_sha256": "0F:DA:93:4F:D4:28:C8:F9:AB:BF:03:D0:CD:1C:E3:11:56:0D:68:22:AB:31:47:BB:4B:CB:98:B0:48:39:48:9B",
   "downloader_code": "6692141"
 }
